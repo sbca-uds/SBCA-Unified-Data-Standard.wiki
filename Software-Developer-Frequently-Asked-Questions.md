@@ -4,7 +4,7 @@ SBCA Unified Data Standard Framework is a codebase for generating, reading, and 
 
 # How do I make use of that code in my application?
 
-Any software that targets the .Net Framework can easily and directly import the compiled code by installing this nuget package.
+Any software that targets the .Net Framework can easily and directly import the compiled code by installing [this nuget package.](https://www.nuget.org/packages/SBCA.UnifiedDataStandard.Framework)
 Any software that does not target the .Net Framework can still use the code in this repository as reference for implementations targeting additional platforms.
 
 # If I think the UDS should be changed or added to, what is the process for making those suggestions?
