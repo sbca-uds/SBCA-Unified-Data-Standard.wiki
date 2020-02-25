@@ -13,7 +13,7 @@ To propose changes to the UDS, make a Pull Request with your suggested changes o
 
 # How can I know if a particular file adheres to the UDS?
 
-To ensure a file adheres to the UDS we use something called Schema Validation. This allows files to be automatedly compared to a Schema standard to see if any part of the file does not match. For a brief explanation of the basics of this technology, check out the tutorial found here.
+To ensure a file adheres to the UDS we use something called Schema Validation. This allows files to be automatedly compared to a Schema standard to see if any part of the file does not match. For a brief explanation of the basics of this technology, check out the tutorial found [here](https://json-schema.org/understanding-json-schema/about.html#about).
 
 # I have additional proprietary information that I want to include in the UDS file, can I do this and the file still be a valid UDS file?
 
