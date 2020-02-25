@@ -1,5 +1,3 @@
-# Welcome to the SBCA Unified Data Standard Repository
-
 # What is the SBCA Unified Data Standard?
 
 The SBCA Unified Data Standard developed by [SBCA](https://www.sbcindustry.com/). It's purpose is to provide a standard data model for the interoperability of machinery and software that are involved in the building, designing, shipping and quality control of structural building components and their connecting hardware, as well as other related information in the structural building component industry. 
