@@ -21,4 +21,25 @@ Yes you can make any additions you want to the UDS file. As long as the requirem
 
 # The UDS requires a valid enumeration option for Lumber Species and Grade, how do I specify in the UDS a proprietary material that is not currently supported by the UDS enumerations?
 
-By specifying a new lumber material with the “Other” enumeration for the Lumber Species and Grade properties and filling in the Description field. For example, an implementation of Rigidlam 2.0E LVL the file might look something like this:
+By specifying a new lumber material with the “Other” enumeration for the Lumber `Species`, `Grade`, `GradingMethod `properties, setting the `Structure` property to `LaminatedVeneerLumber` and filling in the Description field. For example, an implementation of [Rigidlam 2.0E LVL](https://www.roseburg.com/Product/rigidlam-lvl/) the lumber material section of the .component file might look something like this:
+
+```
+"lumbers": [
+    {
+      "guid": "7c63f506-816b-41e7-b5b0-b91d99c50a6d",
+      "description": "Rigidlam 2.0E LVL",
+      "materialType": "Lumber",
+      "nominalThickness": "3.5",
+      "nominalWidth": "3.5",
+      "actualThickness": 3.5,
+      "actualWidth": 3.5,
+      "grade": "Other",
+      "species": "Other",
+      "treatmentType": "Untreated",
+      "gradingMethod": "Other",
+      "structure": "LaminatedVeneerLumber"
+    }
+  ],
+```
+
+
