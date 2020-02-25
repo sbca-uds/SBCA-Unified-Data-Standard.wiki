@@ -1,4 +1,4 @@
-**If you are only interested in using the already compiled Nuget package in your existing applications. Take a look at this explanation instead.**
+**If you are only interested in using the already compiled Nuget package in your existing applications. Take a look at [this question in the FAQ](https://github.com/sbca-uds/SBCA-Unified-Data-Standard/wiki/Software-Developer-Frequently-Asked-Questions#how-do-i-make-use-of-that-code-in-my-application) instead.**
 
 # Getting Started with the SBCA Unified Data Standard Framework
 
